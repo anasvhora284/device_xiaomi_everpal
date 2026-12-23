@@ -1,0 +1,25 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_binary {
+    // Installed as /vendor/bin/vpud: the 4.14 VCU driver only accepts that comm.
+    // The module name differs so it cannot clash with the vendor prebuilt "vpud".
+    name: "vpud.everpal",
+    stem: "vpud",
+    vendor: true,
+    compile_multilib: "first",
+    srcs: ["vpud.c"],
+    shared_libs: [
+        "liblog",
+        "libvcodec_utility_v3a",
+        "libvcodecdrv_v3a",
+        "libvpudv3a_vcodec",
+    ],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+    ],
+}
