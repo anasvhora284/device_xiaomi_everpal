@@ -3,6 +3,19 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Lunaris
+PRODUCT_SYSTEM_PROPERTIES += ro.lunaris.maintainer=Nalla_admi
+WITH_GMS := true
+WITH_PIXEL_LAUNCHER := false
+TARGET_SUPPORTS_QUICK_TAP := true
+TARGET_BOOT_ANIMATION_RES := 1080
+
+# Enable MTK GED KPI
+$(call soong_config_set_bool,libgui,support_mtk_ged_kpi,true)
+
+# Bypass Lock State for Fenrir
+$(call soong_config_set_bool,fastbootd,bypass_lock_state,true)
+
 # Inherit from those products. Most specific first.
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
