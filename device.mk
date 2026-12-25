@@ -369,3 +369,21 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/wifi/,$(TARGET_COPY_OUT_VENDOR)/etc/wifi)
+
+# Debugging
+ifeq ($(TARGET_BUILD_VARIANT),eng)
+PRODUCT_PACKAGES += \
+    bootlog \
+    bootlog.rc
+
+PRODUCT_SYSTEM_EXT_PROPERTIES += \
+    persist.logd.logpersistd=logcatd \
+    persist.logd.logpersistd.rotate_kbytes=4096 \
+    persist.logd.logpersistd.size=32 \
+    persist.logd.size=8388608 \
+    persist.sys.strictmode.disable=true \
+    ro.logd.kernel=true
+
+PRODUCT_VENDOR_PROPERTIES += \
+    ro.lmk.debug=true
+endif

@@ -38,6 +38,10 @@ TARGET_OTA_ASSERT_DEVICE := evergo,evergreen,everpal,opal
 # Boot Image
 BOARD_KERNEL_CMDLINE := bootopt=64S3,32N2,64N2
 BOARD_KERNEL_CMDLINE += androidboot.init_fatal_reboot_target=recovery
+ifeq ($(TARGET_BUILD_VARIANT),eng)
+# Do not drop init and service messages from the kernel log
+BOARD_KERNEL_CMDLINE += printk.devkmsg=on
+endif
 
 BOARD_BOOTIMG_HEADER_VERSION := 2
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true

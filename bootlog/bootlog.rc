@@ -1,0 +1,10 @@
+# Before mount_all, /metadata is already mounted by first stage init
+on early-fs
+    start bootlog
+
+service bootlog /system/bin/sh /system_ext/bin/bootlog
+    user root
+    group root system log readproc
+    seclabel u:r:su:s0
+    disabled
+    oneshot

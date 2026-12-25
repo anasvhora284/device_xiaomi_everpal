@@ -1,0 +1,17 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+sh_binary {
+    name: "bootlog",
+    src: "bootlog.sh",
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "bootlog.rc",
+    src: "bootlog.rc",
+    sub_dir: "init",
+    system_ext_specific: true,
+}
