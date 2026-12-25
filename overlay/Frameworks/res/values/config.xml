@@ -551,4 +551,8 @@
     <bool name="config_carrier_wfc_ims_available">true</bool>
     <bool name="config_allow_ussd_over_ims">true</bool>
 
+    <!-- Double tap of the power button does nothing until the user picks an
+         action in Settings. 0 would open the camera. -->
+    <integer name="config_doubleTapPowerGestureMultiTargetDefaultAction">-1</integer>
+
 </resources>
