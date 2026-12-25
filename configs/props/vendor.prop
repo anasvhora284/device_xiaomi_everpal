@@ -59,7 +59,6 @@ persist.vendor.camera3.pipeline.bufnum.min.low_ram.imgo=6
 persist.vendor.camera3.pipeline.bufnum.min.low_ram.lcso=6
 persist.vendor.camera3.pipeline.bufnum.min.low_ram.rrzo=6
 persist.vendor.camera3.pipeline.bufnum.min.low_ram.rsso=6
-ro.mtk_cam_stereo_camera_support=1
 ro.vendor.camera.directfdyuv.support=1
 ro.vendor.camera.isp.support.colorspace=0
 ro.vendor.camera3.zsl.default=270
@@ -233,7 +232,6 @@ ro.lmk.kill_heaviest_task=false
 ro.lmk.lowmem_min_oom_score=1001
 
 # Background apps limit
-ro.sys.fw.bg_apps_limit=64
 
 # Media
 debug.stagefright.c2inputsurface=-1
