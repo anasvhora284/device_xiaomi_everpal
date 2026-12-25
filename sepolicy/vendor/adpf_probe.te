@@ -1,0 +1,9 @@
+type adpf_probe, domain;
+type adpf_probe_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(adpf_probe)
+
+allow adpf_probe vendor_shell_exec:file rx_file_perms;
+allow adpf_probe vendor_toolbox_exec:file rx_file_perms;
+
+set_prop(adpf_probe, vendor_power_prop)

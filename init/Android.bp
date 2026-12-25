@@ -86,3 +86,9 @@ prebuilt_etc {
     src: "ueventd.mt6833.rc",
     vendor: true,
 }
+
+sh_binary {
+    name: "adpf_probe",
+    src: "adpf_probe.sh",
+    vendor: true,
+}
