@@ -29,6 +29,15 @@ namespace_imports = [
 def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
     return f'{lib}_{partition}' if partition == 'vendor' else None
 
+def patch_bytes(ctx, file, file_path, search: bytes, replace: bytes, *args, **kwargs):
+    with open(file_path, 'rb') as f:
+        data = f.read()
+    if data.count(replace) == 1:
+        return
+    assert data.count(search) == 1 and len(search) == len(replace)
+    with open(file_path, 'wb') as f:
+        f.write(data.replace(search, replace))
+
 lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
     (
@@ -81,7 +90,17 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/hw/audio.primary.mt6833.so' : blob_fixup()
         .add_needed('libstagefright_foundation-v33.so')
         .replace_needed('libalsautils.so', 'libalsautils.mt6833.so')
-        .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
+        .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so')
+        # Stop ultrasound proximity while a call switches output, or it leaks the mic
+        .call(patch_bytes, bytes.fromhex(
+            'a8e24d39bfba0339bff200b908090836a64643b941feff902154129122fdfff042e0329183fdfff063cc209160008052e403142ae503132a'), bytes.fromhex(
+            'bfba0339bff200b9a00640f9080040f9082140f900013fd61f00136b8008005428008052a8b20339e00315aa21008052fd9e04943e000014'))
+        .call(patch_bytes, bytes.fromhex(
+            '88e24d3988020037'), bytes.fromhex(
+            '88b2433988020037'))
+        .call(patch_bytes, bytes.fromhex(
+            '854643b921fefff02154129142feffb0426c1291'), bytes.fromhex(
+            '9fb20339e00314aa21008052ca9d0494e9ffff17')),
     'vendor/lib64/librt_extamp_intf.so': blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
     'vendor/lib/libvcodec_oal.so': blob_fixup()
