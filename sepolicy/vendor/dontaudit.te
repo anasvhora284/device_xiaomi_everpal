@@ -1,1 +1,7 @@
 dontaudit untrusted_app ashmem_device:chr_file open;
+
+# Harmless probes: these reads were never allowed and nothing depends on them
+dontaudit { audioserver mediaserver vtservice } vendor_default_prop:file read;
+dontaudit { rild mtk_hal_camera } default_prop:file read;
+dontaudit { artd hal_graphics_composer_default hal_power_default update_engine } cgroup_v2:file read;
+dontaudit hal_wifi_default persist_vendor_debug_wifi_prop:file read;
