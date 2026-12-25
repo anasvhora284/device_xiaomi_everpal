@@ -1,3 +1,6 @@
+# ADPF
+/(vendor|system/vendor)/bin/adpf_probe                                                                            u:object_r:adpf_probe_exec:s0
+
 # Audio
 /mnt/vendor/persist/audio/us_cal_v2                                                                              u:object_r:mtk_audiohal_data_file:s0
 

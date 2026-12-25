@@ -1,3 +1,14 @@
+# Selects powerhint_adpf.json if the kernel supports it
+service vendor.adpf_probe /vendor/bin/adpf_probe
+    user root
+    group system
+    oneshot
+    disabled
+
+# Must finish before the power HAL starts at late-fs
+on fs
+    exec_start vendor.adpf_probe
+
 on init
     # Create energy-aware scheduler tuning nodes
     mkdir /dev/stune/foreground

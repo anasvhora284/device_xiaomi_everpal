@@ -1,0 +1,21 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// powerhint.json plus the AdpfConfig section of powerhint_adpf.json
+genrule {
+    name: "powerhint_adpf_merged",
+    srcs: [
+        "powerhint_adpf.json",
+        "powerhint.json",
+    ],
+    out: ["powerhint_adpf_merged.json"],
+    cmd: "{ sed '$$d' $(location powerhint_adpf.json); echo ','; sed 1d $(location powerhint.json); } > $(out)",
+}
+
+prebuilt_etc {
+    name: "powerhint_adpf.json",
+    src: ":powerhint_adpf_merged",
+    vendor: true,
+}
