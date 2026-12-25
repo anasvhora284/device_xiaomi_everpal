@@ -228,6 +228,8 @@ ro.lmk.psi_partial_stall_ms=120
 ro.lmk.psi_complete_stall_ms=700
 ro.lmk.kill_timeout_ms=100
 ro.lmk.kill_heaviest_task=false
+# Above 1000: do not kill cached apps only because free memory is low
+ro.lmk.lowmem_min_oom_score=1001
 
 # Background apps limit
 ro.sys.fw.bg_apps_limit=64
