@@ -4,7 +4,6 @@
 #
 
 # Lunaris
-PRODUCT_SYSTEM_PROPERTIES += ro.lunaris.maintainer=Nalla_admi
 WITH_GMS := true
 WITH_PIXEL_LAUNCHER := false
 TARGET_SUPPORTS_QUICK_TAP := true
