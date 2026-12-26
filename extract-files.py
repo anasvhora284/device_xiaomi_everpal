@@ -100,7 +100,11 @@ blob_fixups: blob_fixups_user_type = {
             '88b2433988020037'))
         .call(patch_bytes, bytes.fromhex(
             '854643b921fefff02154129142feffb0426c1291'), bytes.fromhex(
-            '9fb20339e00314aa21008052ca9d0494e9ffff17')),
+            '9fb20339e00314aa21008052ca9d0494e9ffff17'))
+        # Call volume: map 0.0-1.0 to gain steps 1-11, not 1-6
+        .call(patch_bytes, bytes.fromhex(
+            '0090221e0009201e60b240f90800381e'), bytes.fromhex(
+            '0090241e0009201e60b240f90800381e')),
     'vendor/lib64/librt_extamp_intf.so': blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
     'vendor/lib/libvcodec_oal.so': blob_fixup()
