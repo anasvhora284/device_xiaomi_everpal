@@ -1,0 +1,2 @@
+# Temperature readouts in SystemUI
+r_dir_file(platform_app, sysfs_therm)

@@ -272,7 +272,6 @@ persist.vendor.radio.smart.data.switch=1
 persist.vendor.vonr_setting_support=1
 ro.telephony.default_network=32,32,32,32
 ro.telephony.iwlan_operation_mode=AP-assisted
-ro.telephony.sim.count=2
 ro.vendor.md_prop_ver=1
 ro.vendor.mediatek.rsc_name=GL
 ro.vendor.mtk_c2k_lte_mode=0
@@ -365,4 +364,3 @@ dalvik.vm.restore-dex2oat-threads=6
 dalvik.vm.restore-dex2oat-cpu-set=0,1,2,3,4,5
 
 # Zygisk Preforking 
-persist.device_config.runtime_native.usap_pool_enabled=true
