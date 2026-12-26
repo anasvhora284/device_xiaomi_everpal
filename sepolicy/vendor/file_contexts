@@ -30,6 +30,3 @@
 # Video telephony
 
 # Media
-
-# Graphics
-/(vendor|system/vendor)/lib(64)?/libgpu_aux_shim\.so                                                              u:object_r:same_process_hal_file:s0
