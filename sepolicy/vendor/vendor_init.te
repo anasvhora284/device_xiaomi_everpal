@@ -14,3 +14,9 @@ rw_dir_file(vendor_init, sysfs_ged)
 # NVRAM
 set_prop(vendor_init, vendor_mtk_service_nvram_restore_prop)
 set_prop(vendor_init, vendor_mtk_service_nvram_init_prop)
+
+# init opens files with O_CREAT, so the kernel checks for create permission
+# even though these proc files exist and the writes work.
+dontaudit vendor_init { proc_cpufreq proc_perfmgr }:dir add_name;
+dontaudit vendor_init { proc_cpufreq proc_perfmgr }:file create;
+dontaudit { proc_cpufreq proc_perfmgr } proc:filesystem associate;

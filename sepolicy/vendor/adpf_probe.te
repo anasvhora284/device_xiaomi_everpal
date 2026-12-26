@@ -7,3 +7,7 @@ allow adpf_probe vendor_shell_exec:file rx_file_perms;
 allow adpf_probe vendor_toolbox_exec:file rx_file_perms;
 
 set_prop(adpf_probe, vendor_power_prop)
+
+# The kernel checks for this capability first, then lets a task clamp itself
+# without it.
+dontaudit adpf_probe self:capability sys_nice;
