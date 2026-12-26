@@ -1,3 +1,5 @@
 # FM Radio
 get_prop(system_app, vendor_mtk_default_prop)
 get_prop(system_app, vendor_mtk_wmt_prop)
+
+allow system_app proc_stat:file r_file_perms;
