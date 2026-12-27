@@ -367,3 +367,9 @@ dalvik.vm.restore-dex2oat-threads=6
 dalvik.vm.restore-dex2oat-cpu-set=0,1,2,3,4,5
 
 # Zygisk Preforking 
+
+# Swap (mmd): same size as fstab, plus zstd recompression of idle pages
+mmd.zram.enabled=true
+mmd.zram.size=70%
+mmd.zram.comp_algorithm=lz4
+mmd.zram.recompression.enabled=true
