@@ -485,6 +485,10 @@
     <!-- Bytes that the PinnerService will pin for Home app -->
     <integer name="config_pinnerHomePinBytes">6291456</integer>
 
+    <!-- Do not lock the camera (80 MB) and assistant (60 MB) apps in RAM -->
+    <integer name="config_pinnerCameraPinBytes">0</integer>
+    <integer name="config_pinnerAssistantPinBytes">0</integer>
+
     <!-- Bytes that the PinnerService will pin for WebView -->
     <integer name="config_pinnerWebviewPinBytes">20971520</integer>
 
