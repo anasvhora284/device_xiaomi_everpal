@@ -411,6 +411,10 @@
     <!-- Doze: should the TYPE_PICK_UP_GESTURE sensor be used as a pulse signal. -->
     <bool name="config_dozePulsePickup">true</bool>
 
+    <!-- Whether the pick up gesture is on by default. Off: it keeps a Settings service of about
+         70 MB running all the time. Users can still turn it on. -->
+    <bool name="config_dozePickupGestureEnabled">false</bool>
+
     <!-- If true, the display will be shifted around in ambient mode. -->
     <bool name="config_enableBurnInProtection">true</bool>
 
