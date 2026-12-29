@@ -1,9 +1,13 @@
 dontaudit untrusted_app ashmem_device:chr_file open;
 
+# The GPU driver asks for the file system of every buffer. It works without the answer, but the
+# denials of a single app can fill the log.
+dontaudit appdomain unlabeled:filesystem getattr;
+
 # Harmless probes: these reads were never allowed and nothing depends on them
 dontaudit { audioserver mediaserver vtservice } vendor_default_prop:file read;
-dontaudit { rild mtk_hal_camera } default_prop:file read;
-dontaudit { artd hal_graphics_composer_default hal_power_default update_engine } cgroup_v2:file read;
+dontaudit { mnld mtk_hal_camera rild } default_prop:file read;
+dontaudit { artd cameraserver hal_graphics_composer_default hal_power_default update_engine } cgroup_v2:file read;
 dontaudit hal_wifi_default persist_vendor_debug_wifi_prop:file read;
 dontaudit hal_fingerprint_default system_prop:property_service set;
 dontaudit init hal_fingerprint_default:process ptrace;

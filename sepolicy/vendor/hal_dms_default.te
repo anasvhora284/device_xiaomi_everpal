@@ -1,0 +1,2 @@
+# Dolby reports the audio scenario to the audio HAL
+set_prop(hal_dms_default, vendor_mtk_audio_prop)

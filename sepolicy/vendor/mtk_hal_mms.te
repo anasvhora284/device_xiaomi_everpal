@@ -1,0 +1,2 @@
+# Read the boot mode, like the other multimedia HALs
+allow mtk_hal_mms sysfs_boot_mode:file r_file_perms;
