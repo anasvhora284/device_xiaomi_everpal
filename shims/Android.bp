@@ -31,3 +31,15 @@ cc_library_shared {
         "-Werror",
     ],
 }
+
+cc_library_shared {
+    name: "libgoodixhwfingerprint",
+    vendor: true,
+    compile_multilib: "64",
+    srcs: ["goodix_services.cpp"],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+    ],
+}
