@@ -43,3 +43,21 @@ cc_library_shared {
         "-Werror",
     ],
 }
+
+cc_library_shared {
+    name: "libsource_shim",
+    system_ext_specific: true,
+    compile_multilib: "64",
+    srcs: ["source_shim.cpp"],
+    shared_libs: [
+        "libbinder",
+        "libgui",
+        "libui",
+        "libutils",
+    ],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+    ],
+}
