@@ -58,6 +58,12 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libsink.so', 'libsink-mtk.so'),
     'system_ext/lib64/libsink-mtk.so': blob_fixup()
         .add_needed('libaudioclient_shim.so'),
+    'system_ext/lib64/libsource.so': blob_fixup()
+        # Use the old buffer consumer interface from the shim
+        .call(patch_bytes, b'BufferQueue17createBufferQueueE', b'BufferQueue17legacyBufferQueueE')
+        .call(patch_bytes, b'10BufferItemC1Ev', b'10LegacyItemC1Ev')
+        .call(patch_bytes, b'10BufferItemD1Ev', b'10LegacyItemD1Ev')
+        .add_needed('libsource_shim.so'),
     ('vendor/bin/hw/android.hardware.gnss-service.mediatek', 'vendor/lib64/hw/android.hardware.gnss-impl-mediatek.so'): blob_fixup()
         .replace_needed('android.hardware.gnss-V1-ndk_platform.so', 'android.hardware.gnss-V1-ndk.so'),
     ('vendor/bin/hw/android.hardware.neuralnetworks@1.3-service-mtk-neuron', 'vendor/lib64/libnvram.so', 'vendor/lib64/libsysenv.so'): blob_fixup()
