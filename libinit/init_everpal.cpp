@@ -11,13 +11,15 @@
 
 #include "vendor_init.h"
 
-// Values of frameworks/native/build/phone-xhdpi-4096-dalvik-heap.mk.
-// The build defaults are the ones for 6 GB.
-static constexpr const char* kHeap4096[][2] = {
+// The build defaults are the ones for 6 GB. The heap values are from
+// frameworks/native/build/phone-xhdpi-4096-dalvik-heap.mk.
+static constexpr const char* k4096[][2] = {
         {"dalvik.vm.heapstartsize", "8m"},
         {"dalvik.vm.heapgrowthlimit", "192m"},
         {"dalvik.vm.heaptargetutilization", "0.6"},
         {"dalvik.vm.heapmaxfree", "16m"},
+        // With 2, lmkd waits too long on 4 GB and kswapd keeps the CPUs busy.
+        {"ro.lmk.swap_compression_ratio", "1"},
 };
 
 void vendor_process_bootenv() {}
@@ -29,7 +31,7 @@ void vendor_load_properties() {
         return;
     }
 
-    for (const auto& [name, value] : kHeap4096) {
+    for (const auto& [name, value] : k4096) {
         auto pi = const_cast<prop_info*>(__system_property_find(name));
         if (pi != nullptr) {
             __system_property_update(pi, value, strlen(value));
