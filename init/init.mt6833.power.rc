@@ -108,6 +108,9 @@ on property:init.svc.vendor.charger=running
 on property:sys.boot_completed=1
     trigger enable-low-power
 
+    # Only needed to boot faster. Left on, it wakes up idle CPUs for each RCU grace period.
+    write /sys/kernel/rcu_expedited 0
+
 service vendor.gralloc-4-0 /vendor/bin/hw/android.hardware.graphics.allocator@4.0-service-mediatek
     class hal animation
     interface android.hardware.graphics.allocator@4.0::IAllocator default
