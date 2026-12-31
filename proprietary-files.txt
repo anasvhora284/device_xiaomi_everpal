@@ -28,9 +28,7 @@ vendor/lib64/libaudiotoolkit_vendor.so
 vendor/lib64/libaurisysdemo.so
 vendor/lib64/libbessound_hd_mtk_vendor.so
 vendor/lib64/libblisrc32_vendor.so
-vendor/lib/libbwc.so
 vendor/lib64/libcvsd_mtk.so
-vendor/lib/libladder.so
 vendor/lib64/libmisoundcrossfade.so
 vendor/lib64/libmsbc_mtk.so
 vendor/lib64/libmtklimiter_vendor.so
@@ -1151,17 +1149,6 @@ vendor/lib64/libged.so|5f668b5f98c995bc4ea35d4da10b5b03715b10f5
 vendor/lib64/libgpud.so|6d27c3fd402b7239f46307c86b7893595aede782|861e09c56e7398e8a0a48128218cdda2c6ded250
 
 # Media
-vendor/bin/vpud
-vendor/etc/init/vpud.rc
-vendor/lib/libion_mtk.so
-vendor/lib/libion_ulit.so
-vendor/lib/libvcodec_oal.so
-vendor/lib/libvcodec_utility.so
-vendor/lib/libvcodecdrv.so
-vendor/lib/libvcodecdrv_header_stub.so
-vendor/lib/libvpu5.so
-vendor/lib/libvpud_vcodec.so
-vendor/lib/mt6833/libmtk_drvb.so;SYMLINK=vendor/lib/libmtk_drvb.so
 vendor/lib64/AVCSecureVdecCA.so
 vendor/lib64/HEVCSecureVdecCA.so
 vendor/lib64/VP9SecureVdecCA.so
@@ -1240,7 +1227,6 @@ vendor/etc/virtual-spn-conf-by-efgid1.xml
 vendor/etc/virtual-spn-conf-by-efpnn.xml
 vendor/etc/virtual-spn-conf-by-efspn.xml
 vendor/etc/virtual-spn-conf-by-imsi.xml
-vendor/lib/libaedv.so
 vendor/lib64/libccci_util.so
 vendor/lib64/libmnetlink_v104.so
 vendor/lib64/libmtkconfig.so
@@ -1464,3 +1450,10 @@ vendor/firmware/WIFI_RAM_CODE_soc2_2_1_1.bin|80a9df9e496e4d55d91733f97941883a2ea
 vendor/firmware/WIFI_RAM_CODE_soc2_2_1a_1.bin|9fa98689eea3bd6ab91e7faf82ef9fb74b010de1
 vendor/firmware/soc2_2_ram_wifi_1_1_hdr.bin|dfb66af5b3a275ea49fb7c3446757a8fb0384c48
 vendor/firmware/soc2_2_ram_wifi_1a_1_hdr.bin|fa3f34c6f6bba459f68454bf276f9e37489824a1
+
+# Media (64-bit vpud) - from https://github.com/aLpHa-Git-69/vendor_xiaomi_camellia 74fce3f
+vendor/bin/v3avpud|74d44c29eec6412b13f0736bff0998d56d63ef6d
+vendor/etc/init/v3avpud.rc|d7992cd47e937df5568fc9f186908df5212b4abe
+vendor/lib64/libvcodec_utility_v3a.so|58853fac5e6e608f201657e7047c03bb285c5065
+vendor/lib64/libvcodecdrv_v3a.so|afb1ecbcf5ee068d3cbd8c7c806e013672f6135d
+vendor/lib64/libvpudv3a_vcodec.so|55539c176b9eb87dd08def80ca6f75fd435d4e60
