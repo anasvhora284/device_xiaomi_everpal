@@ -17,3 +17,7 @@ dontaudit vendor_init vendor_userdir_file:dir write;
 dontaudit vold persist_data_file:dir read;
 # Unset debug and tuning properties of the 64-bit vpud, about 100 lines in one log
 dontaudit vpud_native default_prop:file read;
+# Camera apps look up every camera property. Apps were never allowed to read these.
+dontaudit untrusted_app vendor_camera_prop:file read;
+# First boot after a format: teei_daemon looks into /data before init has labelled it
+dontaudit tee unlabeled:dir search;
