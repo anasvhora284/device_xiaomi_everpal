@@ -947,6 +947,3 @@ on property:sys.boot_completed=1
 # NVRAM restore triggers for ccci_mdinit
 on property:vendor.service.nvram_init=Ready
     setprop vendor.service.nvram_restore Ready
-
-on property:init.svc.nvram_daemon=stopped
-    setprop vendor.service.nvram_restore Ready
