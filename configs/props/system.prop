@@ -2,4 +2,4 @@
 import /system/etc/props/${ro.boot.board_id}.prop
 
 # Lunaris
-ro.lunaris.maintainer=Anas Vhora
+ro.lunaris.maintainer=Nalla_admi
