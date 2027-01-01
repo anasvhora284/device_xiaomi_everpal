@@ -18,9 +18,6 @@ ro.odm_dlkm.build.fingerprint=POCO/evergreen_global/evergreen:13/TP1A.220624.014
 ro.vendor_dlkm.build.fingerprint=POCO/evergreen_global/evergreen:13/TP1A.220624.014/V14.0.3.0.TGLMIXM:user/release-keys
 
 # Build Info (Marketname)
-ro.product.odm.marketname=POCO M4 Pro 5G
-ro.product.odm_dlkm.marketname=POCO M4 Pro 5G
-ro.product.vendor_dlkm.marketname=POCO M4 Pro 5G
 
 # Build Info (Model)
 ro.product.odm.model=21091116AG

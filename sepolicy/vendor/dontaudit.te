@@ -15,3 +15,5 @@ dontaudit init tmpfs:blk_file read;
 dontaudit system_server proc_irq:dir search;
 dontaudit vendor_init vendor_userdir_file:dir write;
 dontaudit vold persist_data_file:dir read;
+# Unset debug and tuning properties of the 64-bit vpud, about 100 lines in one log
+dontaudit vpud_native default_prop:file read;

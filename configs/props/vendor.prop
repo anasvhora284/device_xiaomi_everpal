@@ -347,7 +347,6 @@ ro.vendor.mtk_svp_on_mtee_support=1
 ro.vendor.mtk_tee_gp_support=1
 
 # Verity
-ro.apk_verity.mode=2
 
 # Media
 # Lunaris 16.2 adds to a shared list without a lock here and media.swcodec aborts
