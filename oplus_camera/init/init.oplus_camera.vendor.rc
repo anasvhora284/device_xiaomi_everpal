@@ -1,0 +1,19 @@
+on post-fs-data
+    mkdir /data/vendor/cam_alog 0777 camera camera
+    mkdir /data/vendor/camera_process 0777 camera camera
+    mkdir /data/vendor/camera_rus 0777 camera camera
+
+service vendor.oplus_camera_uw /vendor/bin/oplus_camera_uw
+    user system
+    group system
+    disabled
+    oneshot
+
+# The camera HAL writes the names of the sensors it found here.
+on property:persist.vendor.camera.mi.module.info=*
+    start vendor.oplus_camera_uw
+
+# A working ultra-wide sensor: use the configs that offer 0.6x.
+on property:vendor.camera.oplus_uw=1
+    mount none /odm/etc/camera/config_uw/camera_unit_config /odm/etc/camera/config/camera_unit_config bind
+    mount none /odm/etc/camera/config_uw/oplus_camera_config /odm/etc/camera/config/oplus_camera_config bind

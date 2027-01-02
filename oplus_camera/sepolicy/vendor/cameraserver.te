@@ -1,0 +1,1 @@
+allow cameraserver priv_app:process setsched;

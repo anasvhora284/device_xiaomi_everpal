@@ -134,6 +134,11 @@ include device/mediatek/sepolicy_vndr/SEPolicy.mk
 BOARD_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/private
 
+# OPPO camera, only if its files were extracted
+ifneq ($(wildcard vendor/oplus/camera/camera-vendor.mk),)
+include $(DEVICE_PATH)/oplus_camera/BoardConfigOplusCamera.mk
+endif
+
 # Security Patch Level
 VENDOR_SECURITY_PATCH := 2024-02-01
 

@@ -1,0 +1,9 @@
+type oplus_camera_uw, domain;
+type oplus_camera_uw_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(oplus_camera_uw)
+
+allow oplus_camera_uw vendor_shell_exec:file rx_file_perms;
+allow oplus_camera_uw vendor_toolbox_exec:file rx_file_perms;
+
+set_prop(oplus_camera_uw, vendor_camera_prop)

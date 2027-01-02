@@ -1,0 +1,2 @@
+# The app and the camera HAL share these files
+typeattribute vendor_camera_data_file mlstrustedobject;
