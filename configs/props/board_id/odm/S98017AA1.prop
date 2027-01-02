@@ -12,6 +12,11 @@ ro.product.odm.device=evergreen
 ro.product.odm_dlkm.device=evergreen
 ro.product.vendor_dlkm.device=evergreen
 
+# Build Info (Name)
+ro.product.odm.name=evergreen_global
+ro.product.odm_dlkm.name=evergreen_global
+ro.product.vendor_dlkm.name=evergreen_global
+
 # Build Info (Fingerprint)
 ro.odm.build.fingerprint=POCO/evergreen_global/evergreen:13/TP1A.220624.014/V14.0.3.0.TGLMIXM:user/release-keys
 ro.odm_dlkm.build.fingerprint=POCO/evergreen_global/evergreen:13/TP1A.220624.014/V14.0.3.0.TGLMIXM:user/release-keys

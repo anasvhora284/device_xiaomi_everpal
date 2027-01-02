@@ -6,6 +6,9 @@
 ro.build.product=evergo
 ro.product.system.device=evergo
 
+# Build Info (Name)
+ro.product.system.name=evergo
+
 # Build Info (Description)
 ro.build.description=evergo-user 13 TP1A.220624.014 V14.0.3.0.TGBCNXM release-keys
 

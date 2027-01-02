@@ -30,7 +30,7 @@ PRODUCT_NAME := lineage_everpal
 PRODUCT_DEVICE := everpal
 PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_BRAND := Redmi
-PRODUCT_MODEL := everpal
+PRODUCT_MODEL := Redmi Note 11 5G
 
 # Build info
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi

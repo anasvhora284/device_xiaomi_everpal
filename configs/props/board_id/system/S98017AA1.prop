@@ -9,6 +9,9 @@ ro.product.system.brand=POCO
 ro.build.product=evergreen
 ro.product.system.device=evergreen
 
+# Build Info (Name)
+ro.product.system.name=evergreen_global
+
 # Build Info (Description)
 ro.build.description=evergreen_global-user 13 TP1A.220624.014 V14.0.3.0.TGLMIXM release-keys
 

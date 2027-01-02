@@ -7,6 +7,11 @@ ro.product.odm.device=evergo
 ro.product.odm_dlkm.device=evergo
 ro.product.vendor_dlkm.device=evergo
 
+# Build Info (Name)
+ro.product.odm.name=evergo_in
+ro.product.odm_dlkm.name=evergo_in
+ro.product.vendor_dlkm.name=evergo_in
+
 # Build Info (Fingerprint)
 ro.odm.build.fingerprint=Redmi/evergo_in/evergo:13/TP1A.220624.014/V14.0.4.0.TGBINXM:user/release-keys
 ro.odm_dlkm.build.fingerprint=Redmi/evergo_in/evergo:13/TP1A.220624.014/V14.0.4.0.TGBINXM:user/release-keys

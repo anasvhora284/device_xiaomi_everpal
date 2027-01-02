@@ -5,6 +5,9 @@
 # Build Info (Codename)
 ro.product.system_ext.device=opal
 
+# Build Info (Name)
+ro.product.system_ext.name=opal_global
+
 # Build Info (Fingerprint)
 ro.system_ext.build.fingerprint=Redmi/opal_global/opal:13/TP1A.220624.014/V14.0.5.0.TGLMIXM:user/release-keys
 

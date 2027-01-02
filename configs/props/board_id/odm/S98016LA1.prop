@@ -12,6 +12,11 @@ ro.product.odm.device=evergo
 ro.product.odm_dlkm.device=evergo
 ro.product.vendor_dlkm.device=evergo
 
+# Build Info (Name)
+ro.product.odm.name=evergo_p_in
+ro.product.odm_dlkm.name=evergo_p_in
+ro.product.vendor_dlkm.name=evergo_p_in
+
 # Build Info (Fingerprint)
 ro.odm.build.fingerprint=POCO/evergo_p_in/evergo:13/TP1A.220624.014/V14.0.3.0.TGBCNXM:user/release-keys
 ro.odm_dlkm.build.fingerprint=POCO/evergo_p_in/evergo:13/TP1A.220624.014/V14.0.3.0.TGBCNXM:user/release-keys

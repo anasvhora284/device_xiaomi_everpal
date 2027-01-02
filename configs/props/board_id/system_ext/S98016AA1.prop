@@ -5,6 +5,9 @@
 # Build Info (Codename)
 ro.product.system_ext.device=evergo
 
+# Build Info (Name)
+ro.product.system_ext.name=evergo
+
 # Build Info (Fingerprint)
 ro.system_ext.build.fingerprint=Redmi/evergo/evergo:13/TP1A.220624.014/V14.0.3.0.TGBCNXM:user/release-keys
 

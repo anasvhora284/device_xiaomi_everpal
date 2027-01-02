@@ -6,6 +6,9 @@
 ro.build.product=opal
 ro.product.system.device=opal
 
+# Build Info (Name)
+ro.product.system.name=opal_global
+
 # Build Info (Description)
 ro.build.description=opal_global-user 13 TP1A.220624.014 V14.0.5.0.TGLMIXM release-keys
 
