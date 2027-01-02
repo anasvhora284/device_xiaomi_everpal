@@ -85,6 +85,11 @@ PRODUCT_PACKAGES += \
 TARGET_SCREEN_HEIGHT := 2400
 TARGET_SCREEN_WIDTH := 1080
 
+# Camera - OPPO camera, only if its files were extracted
+ifneq ($(wildcard vendor/oplus/camera/camera-vendor.mk),)
+$(call inherit-product, $(LOCAL_PATH)/oplus_camera/oplus_camera.mk)
+endif
+
 # Cgroup
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/task_profiles.json:$(TARGET_COPY_OUT_VENDOR)/etc/task_profiles.json \

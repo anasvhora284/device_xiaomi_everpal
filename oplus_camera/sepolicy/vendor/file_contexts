@@ -1,0 +1,39 @@
+/(vendor|system/vendor)/bin/oplus_camera_uw                     u:object_r:oplus_camera_uw_exec:s0
+
+/data/vendor/(cam_alog|camera_process|camera_rus)(/.*)?         u:object_r:vendor_camera_data_file:s0
+
+# Loaded by the app itself
+/(odm|vendor/odm)/lib64/android\.hardware\.common-V2-ndk\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/android\.hardware\.graphics\.allocator-V2-ndk\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/android\.hardware\.graphics\.common-V5-ndk\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/android\.hardware\.graphics\.common-V6-ndk\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/lib2DSlender\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libAlgoInterface\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libAlgoProcess\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libalog\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libAncFilter\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libapsdngsdk\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libapsexif\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libapsjpeg\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libapspng\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libapsultrahdr\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libapsyuv\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libeffect_custom\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libexif-jpeg-aps\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libextendfile\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libFaceBeautyJni\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libFaceDistortionCorrection\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libImageWarpMask\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libmsnativefilter\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libmtkisp_metadata_v3\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libOPAlgoCamFaceBeautyCap\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libOPAlgoCamSinglePortrait\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libOplusSecurity\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libosenseaidlhalclient\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libPreviewDecisionOld\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libsharebuffer\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libUpScale\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libwatermark_photo\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/libWaterMark\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/vendor\.mediatek\.hardware\.camera\.isphal-V1-ndk\.so	u:object_r:same_process_hal_file:s0
+/(odm|vendor/odm)/lib64/vendor\.oplus\.hardware\.osense\.client-V1-ndk\.so	u:object_r:same_process_hal_file:s0

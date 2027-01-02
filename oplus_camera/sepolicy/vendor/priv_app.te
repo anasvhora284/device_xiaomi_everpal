@@ -1,0 +1,8 @@
+# OPPO camera
+allow priv_app vendor_camera_data_file:dir create_dir_perms;
+allow priv_app vendor_camera_data_file:file create_file_perms;
+
+binder_call(priv_app, mtk_hal_camera)
+binder_call(mtk_hal_camera, priv_app)
+
+get_prop(priv_app, vendor_camera_prop)

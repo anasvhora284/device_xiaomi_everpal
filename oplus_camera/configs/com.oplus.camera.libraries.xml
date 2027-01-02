@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-only, see ../NOTICE -->
+<permissions>
+    <library name="oplus.camera.stubs"
+        file="/system_ext/framework/oplus-camera-stubs.jar" />
+    <library name="com.oplus.camera.unit.sdk.adapter"
+        file="/system_ext/framework/com.oplus.camera.unit.sdk.adapter.jar" />
+    <library name="com.oplus.camera.unit.sdk"
+        file="/system_ext/framework/com.oplus.camera.unit.sdk.jar"
+        dependency="oplus.camera.stubs" />
+    <library name="com.oppo.camera.unit.sdk"
+        file="/system_ext/framework/com.oplus.camera.unit.sdk.jar"
+        dependency="oplus.camera.stubs" />
+</permissions>

@@ -1,0 +1,2 @@
+allow priv_app oplus_camera_rus_file:dir create_dir_perms;
+allow priv_app oplus_camera_rus_file:file create_file_perms;
